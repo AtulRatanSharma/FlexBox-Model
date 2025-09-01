@@ -1,0 +1,15 @@
+html{
+    height: 100%;
+}
+.Home{
+    background-color:blueviolet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.sub{
+    text-align: center;
+    color: aliceblue;
+
+}
