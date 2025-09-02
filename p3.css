@@ -1,0 +1,24 @@
+html,body{
+    height: 100%;
+}
+.bar{
+    background-color: whitesmoke;
+    height: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    
+}
+.block{
+    background-color: white;
+    border-radius: 8px;
+    margin: 10px;
+    text-align:center ;
+    flex: 1;
+    /* min-width: 100px;
+    max-width: 100px; */
+}
+/* .icon{
+    
+} */
